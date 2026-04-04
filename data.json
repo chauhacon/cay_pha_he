@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "0",
+    "rels": {
+      "spouses": [
+        "a60b6dfe-facd-4c69-bec0-986c783c7088"
+      ],
+      "children": [
+        "4fadf68c-4e1c-498b-b030-324c2be96a4c",
+        "51fae1b1-4d08-48cb-833d-df27cd1b9e0a",
+        "9efb379c-9a3d-48d4-b4ea-49c2bd724e69",
+        "b4dacc4a-7ada-451d-b121-49313c5bdb19",
+        "0cf9b57c-bebd-414b-8d0b-285b07dbce26"
+      ]
+    },
+    "data": {
+      "first name": "Name",
+      "last name": "Surname",
+      "birthday": 1970,
+      "avatar": "",
+      "gender": "M",
+      "name": "Hà Đình Cống",
+      "birth year": "",
+      "death year": ""
+    }
+  },
+  {
+    "id": "a60b6dfe-facd-4c69-bec0-986c783c7088",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Thị Xưm"
+    },
+    "rels": {
+      "spouses": [
+        "0"
+      ],
+      "children": [
+        "4fadf68c-4e1c-498b-b030-324c2be96a4c",
+        "51fae1b1-4d08-48cb-833d-df27cd1b9e0a",
+        "9efb379c-9a3d-48d4-b4ea-49c2bd724e69",
+        "b4dacc4a-7ada-451d-b121-49313c5bdb19",
+        "0cf9b57c-bebd-414b-8d0b-285b07dbce26"
+      ]
+    }
+  },
+  {
+    "id": "4fadf68c-4e1c-498b-b030-324c2be96a4c",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Dình Hiến"
+    },
+    "rels": {
+      "father": "0",
+      "mother": "a60b6dfe-facd-4c69-bec0-986c783c7088",
+      "spouses": [
+        "2f1a4d18-e44b-44a8-bb7e-0139eadd48a0"
+      ],
+      "children": [
+        "9524ee00-8090-471d-93a1-a61ad9d71501",
+        "1ee147fa-c421-44ee-bead-b6e2bb463d88"
+      ]
+    }
+  },
+  {
+    "id": "51fae1b1-4d08-48cb-833d-df27cd1b9e0a",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Đình Tí"
+    },
+    "rels": {
+      "father": "0",
+      "mother": "a60b6dfe-facd-4c69-bec0-986c783c7088",
+      "spouses": [
+        "f28d712e-c762-4058-9d7a-a2a1169c8141"
+      ],
+      "children": [
+        "a1256ee5-3e55-4ba0-9089-e8c3670a7715",
+        "2eefa8a3-151c-43f9-8b68-c310c83a28c9"
+      ]
+    }
+  },
+  {
+    "id": "9efb379c-9a3d-48d4-b4ea-49c2bd724e69",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Hà Thị Phượng",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "0",
+      "mother": "a60b6dfe-facd-4c69-bec0-986c783c7088",
+      "spouses": [
+        "03c0bdd4-59f2-4f99-b1ec-a90aba94a76a"
+      ],
+      "children": [
+        "56c25f86-25cf-4060-a2be-4115959f5587",
+        "6051acea-2e41-41e3-b516-41767382259d",
+        "3bb13887-f884-46f8-b44e-b9a76ef78229",
+        "3d9402a0-0a0b-450e-88cb-a0abb157ca32"
+      ]
+    }
+  },
+  {
+    "id": "b4dacc4a-7ada-451d-b121-49313c5bdb19",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Đình Hiệu",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "0",
+      "mother": "a60b6dfe-facd-4c69-bec0-986c783c7088",
+      "spouses": [
+        "6630bea4-a54e-41e1-8265-edc658c2a671"
+      ],
+      "children": [
+        "b6728eef-557e-4dac-9eca-e7ef5a847379",
+        "7a46a3e6-5976-415c-a9fb-4a0cb78d2abf"
+      ]
+    }
+  },
+  {
+    "id": "0cf9b57c-bebd-414b-8d0b-285b07dbce26",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Đình Hậu",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "0",
+      "mother": "a60b6dfe-facd-4c69-bec0-986c783c7088",
+      "spouses": [
+        "9f9bdc90-ccbf-4305-ac2b-622fef9b8e42"
+      ],
+      "children": [
+        "80901070-f39a-4ab1-a4aa-2e36572b8571",
+        "7a1ad24d-4655-40f8-9537-7ece78d93ed3"
+      ]
+    }
+  },
+  {
+    "id": "2f1a4d18-e44b-44a8-bb7e-0139eadd48a0",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Đỗ Thị Nụ",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "4fadf68c-4e1c-498b-b030-324c2be96a4c"
+      ],
+      "children": [
+        "9524ee00-8090-471d-93a1-a61ad9d71501",
+        "1ee147fa-c421-44ee-bead-b6e2bb463d88"
+      ]
+    }
+  },
+  {
+    "id": "9524ee00-8090-471d-93a1-a61ad9d71501",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Hà Anh Xuân",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "4fadf68c-4e1c-498b-b030-324c2be96a4c",
+      "mother": "2f1a4d18-e44b-44a8-bb7e-0139eadd48a0",
+      "spouses": [
+        "0bbffa6e-9da3-436e-9bb7-3cb876af3a3e"
+      ],
+      "children": [
+        "cf46afc7-5479-4066-b05a-84b3612ee696",
+        "e5473325-6c4b-4e78-98ce-02b673d206f4"
+      ]
+    }
+  },
+  {
+    "id": "1ee147fa-c421-44ee-bead-b6e2bb463d88",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Công Minh",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "4fadf68c-4e1c-498b-b030-324c2be96a4c",
+      "mother": "2f1a4d18-e44b-44a8-bb7e-0139eadd48a0",
+      "spouses": [
+        "89b4f11a-42a2-4a7a-9e0b-dd78da653214"
+      ],
+      "children": [
+        "1970e9e6-3ed2-4f0c-82b5-c392f230d1ae",
+        "c18cca12-fb69-4118-8db7-abcbb230e2a3"
+      ]
+    }
+  },
+  {
+    "id": "f28d712e-c762-4058-9d7a-a2a1169c8141",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Thị Dịu",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "51fae1b1-4d08-48cb-833d-df27cd1b9e0a"
+      ],
+      "children": [
+        "a1256ee5-3e55-4ba0-9089-e8c3670a7715",
+        "2eefa8a3-151c-43f9-8b68-c310c83a28c9"
+      ]
+    }
+  },
+  {
+    "id": "a1256ee5-3e55-4ba0-9089-e8c3670a7715",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Hà Thị Huyền",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "51fae1b1-4d08-48cb-833d-df27cd1b9e0a",
+      "mother": "f28d712e-c762-4058-9d7a-a2a1169c8141",
+      "spouses": [
+        "542c5ea4-69d0-4b79-ba1c-3d8e19f6437e"
+      ],
+      "children": [
+        "cabbcb98-155b-401b-a59c-0076a80efc47",
+        "ef771251-a729-48ec-bd3c-a75cc2da53b1"
+      ]
+    }
+  },
+  {
+    "id": "2eefa8a3-151c-43f9-8b68-c310c83a28c9",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Đình Hùng",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "51fae1b1-4d08-48cb-833d-df27cd1b9e0a",
+      "mother": "f28d712e-c762-4058-9d7a-a2a1169c8141",
+      "spouses": [
+        "e0bd13e6-eca6-48ba-a67f-2e532100363c"
+      ],
+      "children": [
+        "14e14037-072c-446f-8aa1-2666f257c160"
+      ]
+    }
+  },
+  {
+    "id": "0bbffa6e-9da3-436e-9bb7-3cb876af3a3e",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Nguyễn Mạnh Hùng",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "9524ee00-8090-471d-93a1-a61ad9d71501"
+      ],
+      "children": [
+        "cf46afc7-5479-4066-b05a-84b3612ee696",
+        "e5473325-6c4b-4e78-98ce-02b673d206f4"
+      ]
+    }
+  },
+  {
+    "id": "cf46afc7-5479-4066-b05a-84b3612ee696",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Nguyễn Hà Châu Anh",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "9524ee00-8090-471d-93a1-a61ad9d71501",
+      "mother": "0bbffa6e-9da3-436e-9bb7-3cb876af3a3e"
+    }
+  },
+  {
+    "id": "e5473325-6c4b-4e78-98ce-02b673d206f4",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Nguyễn Minh Quân",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "9524ee00-8090-471d-93a1-a61ad9d71501",
+      "mother": "0bbffa6e-9da3-436e-9bb7-3cb876af3a3e"
+    }
+  },
+  {
+    "id": "89b4f11a-42a2-4a7a-9e0b-dd78da653214",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Phạm Thị Thu Hà",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "1ee147fa-c421-44ee-bead-b6e2bb463d88"
+      ],
+      "children": [
+        "1970e9e6-3ed2-4f0c-82b5-c392f230d1ae",
+        "c18cca12-fb69-4118-8db7-abcbb230e2a3"
+      ]
+    }
+  },
+  {
+    "id": "1970e9e6-3ed2-4f0c-82b5-c392f230d1ae",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Gia Khôi",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "1ee147fa-c421-44ee-bead-b6e2bb463d88",
+      "mother": "89b4f11a-42a2-4a7a-9e0b-dd78da653214"
+    }
+  },
+  {
+    "id": "c18cca12-fb69-4118-8db7-abcbb230e2a3",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Gia Nguyên",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "1ee147fa-c421-44ee-bead-b6e2bb463d88",
+      "mother": "89b4f11a-42a2-4a7a-9e0b-dd78da653214"
+    }
+  },
+  {
+    "id": "542c5ea4-69d0-4b79-ba1c-3d8e19f6437e",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Văn Đình",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "a1256ee5-3e55-4ba0-9089-e8c3670a7715"
+      ],
+      "children": [
+        "cabbcb98-155b-401b-a59c-0076a80efc47",
+        "ef771251-a729-48ec-bd3c-a75cc2da53b1"
+      ]
+    }
+  },
+  {
+    "id": "cabbcb98-155b-401b-a59c-0076a80efc47",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Hà Anh",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "a1256ee5-3e55-4ba0-9089-e8c3670a7715",
+      "mother": "542c5ea4-69d0-4b79-ba1c-3d8e19f6437e"
+    }
+  },
+  {
+    "id": "ef771251-a729-48ec-bd3c-a75cc2da53b1",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Minh Quang",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "a1256ee5-3e55-4ba0-9089-e8c3670a7715",
+      "mother": "542c5ea4-69d0-4b79-ba1c-3d8e19f6437e"
+    }
+  },
+  {
+    "id": "e0bd13e6-eca6-48ba-a67f-2e532100363c",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Minh Khuê",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "2eefa8a3-151c-43f9-8b68-c310c83a28c9"
+      ],
+      "children": [
+        "14e14037-072c-446f-8aa1-2666f257c160"
+      ]
+    }
+  },
+  {
+    "id": "14e14037-072c-446f-8aa1-2666f257c160",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Việt Anh",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "2eefa8a3-151c-43f9-8b68-c310c83a28c9",
+      "mother": "e0bd13e6-eca6-48ba-a67f-2e532100363c"
+    }
+  },
+  {
+    "id": "03c0bdd4-59f2-4f99-b1ec-a90aba94a76a",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Năng Lương",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "9efb379c-9a3d-48d4-b4ea-49c2bd724e69"
+      ],
+      "children": [
+        "56c25f86-25cf-4060-a2be-4115959f5587",
+        "6051acea-2e41-41e3-b516-41767382259d",
+        "3bb13887-f884-46f8-b44e-b9a76ef78229",
+        "3d9402a0-0a0b-450e-88cb-a0abb157ca32"
+      ]
+    }
+  },
+  {
+    "id": "56c25f86-25cf-4060-a2be-4115959f5587",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Hải An",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "9efb379c-9a3d-48d4-b4ea-49c2bd724e69",
+      "mother": "03c0bdd4-59f2-4f99-b1ec-a90aba94a76a",
+      "spouses": [
+        "058f61b2-6b09-4148-813f-2424e827f2fb"
+      ],
+      "children": [
+        "396895c3-d611-4507-aa2f-6dde629185d9",
+        "46cf92f6-f968-4164-ad98-eb7e11d2fba1"
+      ]
+    }
+  },
+  {
+    "id": "6051acea-2e41-41e3-b516-41767382259d",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Quỳnh Chang",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "9efb379c-9a3d-48d4-b4ea-49c2bd724e69",
+      "mother": "03c0bdd4-59f2-4f99-b1ec-a90aba94a76a",
+      "spouses": [
+        "18163a1c-5cd6-4056-868e-caebc6a8dd05"
+      ],
+      "children": [
+        "223461ba-3e85-4b4a-97e8-84450b1a9d00"
+      ]
+    }
+  },
+  {
+    "id": "3bb13887-f884-46f8-b44e-b9a76ef78229",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Năng Hà Chưởng",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "9efb379c-9a3d-48d4-b4ea-49c2bd724e69",
+      "mother": "03c0bdd4-59f2-4f99-b1ec-a90aba94a76a",
+      "spouses": [
+        "701eaca3-63db-4087-9b5c-f04b36214ba8"
+      ],
+      "children": [
+        "473f4c14-19e2-4ffb-993e-d1873d75d4ff",
+        "c57b12d8-2b2d-42b4-a530-2359aac49bbb"
+      ]
+    }
+  },
+  {
+    "id": "3d9402a0-0a0b-450e-88cb-a0abb157ca32",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Năng Hà Thứ",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "9efb379c-9a3d-48d4-b4ea-49c2bd724e69",
+      "mother": "03c0bdd4-59f2-4f99-b1ec-a90aba94a76a",
+      "spouses": [
+        "a5d1247f-9da7-4467-a63a-45ab0ff35783"
+      ],
+      "children": [
+        "274a9d5b-f2c3-4dba-8166-fdd5db129628",
+        "c4ba1c4f-1ce2-4e71-9932-4377a6aa453a",
+        "03b3bada-c2c0-45b8-a572-7cfeb939f6d2",
+        "9179e912-7e4c-4ead-8a6a-e1ac8009efef"
+      ]
+    }
+  },
+  {
+    "id": "058f61b2-6b09-4148-813f-2424e827f2fb",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Nguyễn Bá Thuyên",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "56c25f86-25cf-4060-a2be-4115959f5587"
+      ],
+      "children": [
+        "396895c3-d611-4507-aa2f-6dde629185d9",
+        "46cf92f6-f968-4164-ad98-eb7e11d2fba1"
+      ]
+    }
+  },
+  {
+    "id": "396895c3-d611-4507-aa2f-6dde629185d9",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Nguyên Chương",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "56c25f86-25cf-4060-a2be-4115959f5587",
+      "mother": "058f61b2-6b09-4148-813f-2424e827f2fb"
+    }
+  },
+  {
+    "id": "46cf92f6-f968-4164-ad98-eb7e11d2fba1",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Nguyên Khang",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "56c25f86-25cf-4060-a2be-4115959f5587",
+      "mother": "058f61b2-6b09-4148-813f-2424e827f2fb"
+    }
+  },
+  {
+    "id": "18163a1c-5cd6-4056-868e-caebc6a8dd05",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Thanh Tùng",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "6051acea-2e41-41e3-b516-41767382259d"
+      ],
+      "children": [
+        "223461ba-3e85-4b4a-97e8-84450b1a9d00"
+      ]
+    }
+  },
+  {
+    "id": "223461ba-3e85-4b4a-97e8-84450b1a9d00",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Huyền Minh Anh",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "6051acea-2e41-41e3-b516-41767382259d",
+      "mother": "18163a1c-5cd6-4056-868e-caebc6a8dd05"
+    }
+  },
+  {
+    "id": "701eaca3-63db-4087-9b5c-f04b36214ba8",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Đinh Thu Hằng",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "3bb13887-f884-46f8-b44e-b9a76ef78229"
+      ],
+      "children": [
+        "473f4c14-19e2-4ffb-993e-d1873d75d4ff",
+        "c57b12d8-2b2d-42b4-a530-2359aac49bbb"
+      ]
+    }
+  },
+  {
+    "id": "473f4c14-19e2-4ffb-993e-d1873d75d4ff",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Phương Minh",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "3bb13887-f884-46f8-b44e-b9a76ef78229",
+      "mother": "701eaca3-63db-4087-9b5c-f04b36214ba8"
+    }
+  },
+  {
+    "id": "c57b12d8-2b2d-42b4-a530-2359aac49bbb",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Năng Huy",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "3bb13887-f884-46f8-b44e-b9a76ef78229",
+      "mother": "701eaca3-63db-4087-9b5c-f04b36214ba8"
+    }
+  },
+  {
+    "id": "a5d1247f-9da7-4467-a63a-45ab0ff35783",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Vũ Thị Ngân",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "3d9402a0-0a0b-450e-88cb-a0abb157ca32"
+      ],
+      "children": [
+        "274a9d5b-f2c3-4dba-8166-fdd5db129628",
+        "c4ba1c4f-1ce2-4e71-9932-4377a6aa453a",
+        "03b3bada-c2c0-45b8-a572-7cfeb939f6d2",
+        "9179e912-7e4c-4ead-8a6a-e1ac8009efef"
+      ]
+    }
+  },
+  {
+    "id": "274a9d5b-f2c3-4dba-8166-fdd5db129628",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Bảo Châu",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "3d9402a0-0a0b-450e-88cb-a0abb157ca32",
+      "mother": "a5d1247f-9da7-4467-a63a-45ab0ff35783"
+    }
+  },
+  {
+    "id": "c4ba1c4f-1ce2-4e71-9932-4377a6aa453a",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Minh Phương",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "3d9402a0-0a0b-450e-88cb-a0abb157ca32",
+      "mother": "a5d1247f-9da7-4467-a63a-45ab0ff35783"
+    }
+  },
+  {
+    "id": "03b3bada-c2c0-45b8-a572-7cfeb939f6d2",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Năng Bảo Khôi",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "3d9402a0-0a0b-450e-88cb-a0abb157ca32",
+      "mother": "a5d1247f-9da7-4467-a63a-45ab0ff35783"
+    }
+  },
+  {
+    "id": "9179e912-7e4c-4ead-8a6a-e1ac8009efef",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Lê Năng Minh Khoa",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "3d9402a0-0a0b-450e-88cb-a0abb157ca32",
+      "mother": "a5d1247f-9da7-4467-a63a-45ab0ff35783"
+    }
+  },
+  {
+    "id": "6630bea4-a54e-41e1-8265-edc658c2a671",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Thị Bình",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "b4dacc4a-7ada-451d-b121-49313c5bdb19"
+      ],
+      "children": [
+        "b6728eef-557e-4dac-9eca-e7ef5a847379",
+        "7a46a3e6-5976-415c-a9fb-4a0cb78d2abf"
+      ]
+    }
+  },
+  {
+    "id": "b6728eef-557e-4dac-9eca-e7ef5a847379",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Tuấn Hưng",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "b4dacc4a-7ada-451d-b121-49313c5bdb19",
+      "mother": "6630bea4-a54e-41e1-8265-edc658c2a671",
+      "spouses": [
+        "c204fccb-03e1-4446-a908-96e02b075468"
+      ],
+      "children": [
+        "8e9b62a7-d7f8-4e06-b913-247cbdbf18b3"
+      ]
+    }
+  },
+  {
+    "id": "7a46a3e6-5976-415c-a9fb-4a0cb78d2abf",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Tuấn Hiệp",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "b4dacc4a-7ada-451d-b121-49313c5bdb19",
+      "mother": "6630bea4-a54e-41e1-8265-edc658c2a671",
+      "spouses": [
+        "ed84389f-1da5-49f7-926e-c6f563360c49"
+      ],
+      "children": [
+        "49f8a3d9-e11c-4f41-ae19-863f712968db",
+        "0ec44c0e-a46d-4f37-8739-c926ff199917"
+      ]
+    }
+  },
+  {
+    "id": "c204fccb-03e1-4446-a908-96e02b075468",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Nguyễn Quỳnh Trang",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "b6728eef-557e-4dac-9eca-e7ef5a847379"
+      ],
+      "children": [
+        "8e9b62a7-d7f8-4e06-b913-247cbdbf18b3"
+      ]
+    }
+  },
+  {
+    "id": "8e9b62a7-d7f8-4e06-b913-247cbdbf18b3",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Hà Ngọc Ánh Vân",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "b6728eef-557e-4dac-9eca-e7ef5a847379",
+      "mother": "c204fccb-03e1-4446-a908-96e02b075468"
+    }
+  },
+  {
+    "id": "ed84389f-1da5-49f7-926e-c6f563360c49",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Trần Thị Thoa",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "7a46a3e6-5976-415c-a9fb-4a0cb78d2abf"
+      ],
+      "children": [
+        "49f8a3d9-e11c-4f41-ae19-863f712968db",
+        "0ec44c0e-a46d-4f37-8739-c926ff199917"
+      ]
+    }
+  },
+  {
+    "id": "49f8a3d9-e11c-4f41-ae19-863f712968db",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Tuấn Long",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "7a46a3e6-5976-415c-a9fb-4a0cb78d2abf",
+      "mother": "ed84389f-1da5-49f7-926e-c6f563360c49"
+    }
+  },
+  {
+    "id": "0ec44c0e-a46d-4f37-8739-c926ff199917",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Tuấn Sơn",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "7a46a3e6-5976-415c-a9fb-4a0cb78d2abf",
+      "mother": "ed84389f-1da5-49f7-926e-c6f563360c49"
+    }
+  },
+  {
+    "id": "9f9bdc90-ccbf-4305-ac2b-622fef9b8e42",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Lê Thị Thủy",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "0cf9b57c-bebd-414b-8d0b-285b07dbce26"
+      ],
+      "children": [
+        "80901070-f39a-4ab1-a4aa-2e36572b8571",
+        "7a1ad24d-4655-40f8-9537-7ece78d93ed3"
+      ]
+    }
+  },
+  {
+    "id": "80901070-f39a-4ab1-a4aa-2e36572b8571",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Đức Hiếu",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "0cf9b57c-bebd-414b-8d0b-285b07dbce26",
+      "mother": "9f9bdc90-ccbf-4305-ac2b-622fef9b8e42",
+      "spouses": [
+        "e1232a00-6486-416f-acf7-65c8f8ac9d14"
+      ],
+      "children": [
+        "674740c6-8b4d-41f0-90a8-ec5c65b9a4ad",
+        "326649fb-112f-40f6-8b70-27145b4ffbd9"
+      ]
+    }
+  },
+  {
+    "id": "7a1ad24d-4655-40f8-9537-7ece78d93ed3",
+    "data": {
+      "gender": "M",
+      "avatar": "",
+      "name": "Hà Quang Huy",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "0cf9b57c-bebd-414b-8d0b-285b07dbce26",
+      "mother": "9f9bdc90-ccbf-4305-ac2b-622fef9b8e42",
+      "spouses": [
+        "6841ff48-37c4-4e20-aa6e-ca1641770e1c"
+      ]
+    }
+  },
+  {
+    "id": "e1232a00-6486-416f-acf7-65c8f8ac9d14",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Nguyễn Thị Ngọc Mai",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "80901070-f39a-4ab1-a4aa-2e36572b8571"
+      ],
+      "children": [
+        "674740c6-8b4d-41f0-90a8-ec5c65b9a4ad",
+        "326649fb-112f-40f6-8b70-27145b4ffbd9"
+      ]
+    }
+  },
+  {
+    "id": "674740c6-8b4d-41f0-90a8-ec5c65b9a4ad",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Hà Khánh Vân",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "80901070-f39a-4ab1-a4aa-2e36572b8571",
+      "mother": "e1232a00-6486-416f-acf7-65c8f8ac9d14"
+    }
+  },
+  {
+    "id": "326649fb-112f-40f6-8b70-27145b4ffbd9",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Hà Kim Thư",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "father": "80901070-f39a-4ab1-a4aa-2e36572b8571",
+      "mother": "e1232a00-6486-416f-acf7-65c8f8ac9d14"
+    }
+  },
+  {
+    "id": "6841ff48-37c4-4e20-aa6e-ca1641770e1c",
+    "data": {
+      "gender": "F",
+      "avatar": "",
+      "name": "Trương Hoàng Khánh Nhi",
+      "birth year": "",
+      "death year": ""
+    },
+    "rels": {
+      "spouses": [
+        "7a1ad24d-4655-40f8-9537-7ece78d93ed3"
+      ],
+      "children": []
+    }
+  }
+]
