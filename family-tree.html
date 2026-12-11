@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Cây phả hệ · Gia phả gia đình</title>
+  <link rel="stylesheet" href="vendor/family-chart-0.2.1.css">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="vendor/d3-6.7.0.min.js"></script>
+  <script defer src="vendor/family-chart-0.2.1.min.js"></script>
+  <script defer src="family-tree.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./"><span class="brand-mark" aria-hidden="true"></span>Gia phả</a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="family-tree.html" aria-current="page">Cây phả hệ</a>
+        <a href="important-dates.html">Ngày quan trọng</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell subpage">
+    <div class="page-heading">
+      <div>
+        <h1>Cây phả hệ</h1>
+        <p>Chọn một thành viên để xem nhánh gia đình của người đó.</p>
+      </div>
+    </div>
+    <p id="tree-status" class="notice" role="status">Đang tải cây phả hệ…</p>
+    <div id="tree-panel" class="tree-panel" hidden>
+      <div id="FamilyChart" class="f3" role="region" aria-label="Sơ đồ cây phả hệ"></div>
+      <div class="tree-controls" role="group" aria-label="Điều khiển sơ đồ">
+        <div id="tree-orientation" class="segmented" role="group" aria-label="Hướng hiển thị cây phả hệ">
+          <button type="button" data-orientation="vertical" aria-pressed="true">Dọc</button>
+          <button type="button" data-orientation="horizontal" aria-pressed="false">Ngang</button>
+        </div>
+        <div class="tree-actions">
+          <button id="tree-fit" type="button" aria-label="Toàn cây" title="Toàn cây">
+            <span class="zoom-out-icon" aria-hidden="true"></span>
+          </button>
+          <button id="tree-fullscreen" type="button" aria-controls="tree-panel" aria-label="Toàn màn hình" title="Toàn màn hình">
+            <span class="fullscreen-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <p id="tree-help" class="tree-help" hidden>Kéo để di chuyển. Cuộn hoặc chụm hai ngón tay để thu phóng.</p>
+    <noscript><p class="notice">Bật JavaScript để xem cây phả hệ.</p></noscript>
+  </main>
+</body>
+</html>

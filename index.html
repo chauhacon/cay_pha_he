@@ -1,56 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cây phả hệ</title>
-  <style>
-    /* Apply full height to the body and remove margin */
-    body, html {
-      height: 100%;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;  /* Center content vertically */
-      align-items: center;      /* Center content horizontally */
-      font-family: Arial, sans-serif;  /* Optional: Set a font */
-      background-color: #f4f4f4;  /* Optional: Set background color */
-    }
-    
-    /* Add some spacing and styling for the buttons */
-    button {
-      font-size: 16px;
-      padding: 10px 20px;
-      margin: 10px;
-      background-color: #4CAF50; /* Green background */
-      color: white;
-      border: none;
-      cursor: pointer;
-      border-radius: 5px;
-    }
-
-    button:hover {
-      background-color: #45a049; /* Darker green on hover */
-    }
-    
-    /* Center the heading text */
-    h1 {
-      text-align: center;
-      margin-bottom: 30px;
-      font-size: 24px;
-      color: #333;  /* Dark text color */
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Gia phả gia đình</title>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-
-  <h1>Cây phả hệ</h1>
-  
-  <!-- Button to navigate to first HTML file -->
-  <button onclick="window.location.href='p1.html'">Demo ngang</button>
-  
-  <!-- Button to navigate to second HTML file -->
-  <button onclick="window.location.href='p2.html'">Demo dọc</button>
-
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./" aria-current="page"><span class="brand-mark" aria-hidden="true"></span>Gia phả</a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="family-tree.html">Cây phả hệ</a>
+        <a href="important-dates.html">Ngày quan trọng</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell home-main">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Gia đình<br><em>qua các thế hệ</em></h1>
+        <p>Khám phá mối liên hệ giữa các thế hệ và ghi nhớ những ngày quan trọng của gia đình.</p>
+      </div>
+      <img class="hero-image" src="assets/banyan-heritage.webp" alt="Tranh cây đa cổ thụ bên những thửa ruộng và dãy núi" width="1440" height="1080" fetchpriority="high">
+    </section>
+    <nav class="home-links" aria-label="Các mục chính">
+      <a class="section-card" href="family-tree.html">
+        <span class="section-icon section-icon-tree" aria-hidden="true"><span></span></span>
+        <div>
+          <h2>Cây phả hệ</h2>
+          <p>Xem các thành viên và mối quan hệ trong gia đình.</p>
+        </div>
+        <span class="card-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="section-card" href="important-dates.html">
+        <span class="section-icon section-icon-dates" aria-hidden="true"><span></span></span>
+        <div>
+          <h2>Ngày quan trọng</h2>
+          <p>Theo dõi ngày giỗ và lịch họp đại gia đình.</p>
+        </div>
+        <span class="card-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </main>
 </body>
 </html>

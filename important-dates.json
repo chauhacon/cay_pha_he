@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "title": "Giỗ ông Hà Đình Trung",
+      "type": "anniversary",
+      "calendar": "lunar",
+      "date": { "day": 21, "month": 11 }
+    },
+    {
+      "title": "Giỗ bà Lê Thị Thực",
+      "type": "anniversary",
+      "calendar": "lunar",
+      "date": { "day": 21, "month": 11 }
+    },
+    {
+      "title": "Giỗ ông Hà Đình Ven",
+      "type": "anniversary",
+      "calendar": "lunar",
+      "date": { "day": 5, "month": 7 }
+    },
+    {
+      "title": "Giỗ ông Hà Đình Cống",
+      "type": "anniversary",
+      "calendar": "lunar",
+      "date": { "day": 4, "month": 9 }
+    },
+    {
+      "title": "Giỗ bà Lê Thị Xưm",
+      "type": "anniversary",
+      "calendar": "lunar",
+      "date": { "day": 21, "month": 5 }
+    },
+    {
+      "title": "Ngày giỗ họ của gia tộc Hà Đình",
+      "type": "reunion",
+      "calendar": "lunar",
+      "date": { "day": 15, "month": 1 }
+    },
+    {
+      "title": "Ngày họp gia đình con cháu nhà ông Hà Đình Cống",
+      "type": "reunion",
+      "calendar": "lunar",
+      "date": { "month": 12, "daysBeforeMonthEnd": 1 }
+    }
+  ]
+}

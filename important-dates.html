@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Ngày quan trọng · Gia phả gia đình</title>
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="important-dates.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./"><span class="brand-mark" aria-hidden="true"></span>Gia phả</a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="family-tree.html">Cây phả hệ</a>
+        <a href="important-dates.html" aria-current="page">Ngày quan trọng</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell subpage">
+    <div class="page-heading">
+      <div>
+        <h1>Ngày quan trọng</h1>
+        <p>Theo dõi ngày giỗ và ngày họp đại gia đình theo lịch dương hoặc lịch âm.</p>
+      </div>
+    </div>
+
+    <div class="dates-layout">
+      <section class="dates-panel upcoming-panel" aria-labelledby="upcoming-title">
+        <h2 id="upcoming-title">Sắp tới</h2>
+        <p id="dates-status" class="notice" role="status">Đang tải các ngày quan trọng…</p>
+        <ul id="upcoming-events" class="events-list" hidden></ul>
+      </section>
+
+      <section id="calendar" class="dates-panel calendar-panel" aria-labelledby="calendar-title" hidden>
+        <div class="calendar-header">
+          <div>
+            <h2 id="calendar-title">Lịch gia đình</h2>
+            <p class="panel-caption">Giờ Việt Nam (UTC+7)</p>
+          </div>
+          <div id="calendar-mode" class="segmented" role="group" aria-label="Loại lịch">
+            <button type="button" data-calendar="solar" aria-pressed="true">Lịch dương</button>
+            <button type="button" data-calendar="lunar" aria-pressed="false">Lịch âm</button>
+          </div>
+        </div>
+        <div class="month-bar">
+          <h3 id="calendar-month" aria-live="polite"></h3>
+          <div class="month-controls">
+            <button id="calendar-prev" type="button" aria-label="Tháng trước">‹</button>
+            <button id="calendar-today" type="button">Hôm nay</button>
+            <button id="calendar-next" type="button" aria-label="Tháng sau">›</button>
+          </div>
+        </div>
+        <div class="calendar-grid calendar-weekdays" aria-hidden="true">
+          <span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span>
+        </div>
+        <div id="calendar-days" class="calendar-grid" role="group" aria-labelledby="calendar-month"></div>
+        <div id="calendar-details" class="calendar-details" aria-live="polite"></div>
+      </section>
+    </div>
+    <noscript><p class="notice">Bật JavaScript để xem lịch và các ngày quan trọng.</p></noscript>
+  </main>
+</body>
+</html>
